@@ -11,7 +11,7 @@
   "game": {
     "version": "1.05",
     "downloadUrl": "https://github.com/KovalskiVlAdd/mygame-updates/releases/download/v0.0.4/MyGameLauncher.zip",
-    "downloadSha256": "A8FE9A20EC3B6C90521904EBB9EF8A1434C6281364CA0A78F252CE9CDF5C31F3",
+    "downloadSha256": "F9352B927B7DC3D9D02B5B734A83969413B7364CB5210ACC5E8CCD87EE15D6D8",
     "gameExecutable": "Game/TestProject.exe",
     "changelog": [
       "Интерфейс игры был изменен",
@@ -27,7 +27,7 @@
   "gameLinux": {
   "version": "1.05",
   "downloadUrl": "https://github.com/KovalskiVlAdd/mygame-updates/releases/download/v0.0.4/MyGameLauncher_Linux.zip",
-  "downloadSha256": "032A0747BC6683A02971840AB4ABD5841B748B7CA98B4FDDA4795E3F845359BC",
+  "downloadSha256": "B98FB2A960D25A40AF12D305731E15D0738A08016726F54D8AE5AF4B9CD3C530",
   "gameExecutable": "TestProject.x86_64",
   "changelog": ["Интерфейс игры был изменен",
       "Добавлена сцена загрузки",
