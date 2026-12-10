@@ -28,7 +28,7 @@
   "version": "1.05",
   "downloadUrl": "https://github.com/KovalskiVlAdd/mygame-updates/releases/download/v0.0.4/MyGameLauncher_Linux.zip",
   "downloadSha256": "FC525503FDA14FC09B06A0A46B22DB44D259A867E440741F07ECC91359267124",
-  "gameExecutable": "Game/TestProject.x86_64",
+  "gameExecutable": "Game/GameLinux.x86_64",
   "changelog": ["Интерфейс игры был изменен",
       "Добавлена сцена загрузки",
       "Эффект попадания из оружия по стенам был изменен",
